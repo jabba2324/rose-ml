@@ -1,0 +1,4 @@
+torch
+transformers
+sentencepiece
+coremltools>=7.0
